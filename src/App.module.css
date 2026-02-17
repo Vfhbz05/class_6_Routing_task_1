@@ -1,0 +1,432 @@
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.mainPage {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.todoList {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.todo {
+  background: rgb(170, 238, 255);
+  border: 1px solid rgb(204, 224, 255);
+  border-radius: 8px;
+  padding: 5px 7px;
+  margin-bottom: 10px;
+  color: rgb(253, 253, 253);
+  align-items: center;
+  gap: 8px;
+  display: flex;
+}
+.taskLink {
+  text-decoration: none;
+  color: rgb(69, 96, 214); 
+  flex: 1;
+}
+.number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  min-height: 36px;
+  background: white;
+  color: rgb(69, 96, 214);
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 16px;
+  margin-right: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.title {
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  color: rgb(69, 96, 214);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.sortBtn {
+  padding: 8px 16px;
+  margin: 10px 0;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.sortBtn:hover {
+  background-color: #0056b3;
+}
+
+.sortBtnActive {
+  background-color: #fc1ef1;
+}
+
+.sortBtnActive:hover {
+  background-color: #8f1389;
+}
+
+.sortInfo {
+  margin: 10px 0 20px 0;
+  color: #969696;
+  font-size: 14px;
+}
+
+.searchBlock {
+  position: relative;
+  font-size: 13px;
+  font-weight: 600;
+  color: #e0bf04;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+  background-color: #fdf7d5;
+  border-radius: 20px;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+  margin-bottom: 12px;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: #ccbf05;
+  box-shadow: 0 0 0 3px rgba(69, 96, 214, 0.1);
+}
+
+.searchInput:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.clearSearchBtn {
+  padding: 10px 20px;
+  font-family: inherit;
+  background: #e0bf04;
+  color: rgb(10, 10, 10);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.clearSearchBtn:hover {
+  background-color: #c9aa03;
+}
+
+.addBlock {
+  position: relative;
+  font-size: 13px;
+  font-weight: 600;
+  color: #46a819;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+  background-color: #e4fdd5;
+  border-radius: 20px;
+}
+
+.input2 {
+  padding: 12px 16px;
+  width: 100%;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+  margin-bottom: 12px;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.input2:focus {
+  outline: none;
+  border-color: #187510;
+  box-shadow: 0 0 0 3px rgba(69, 96, 214, 0.1);
+}
+
+.input2:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.addBtn {
+  padding: 10px 20px;
+  font-family: inherit;
+  background: #46a819;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.addBtn:hover {
+  background-color: #3a8c15;
+}
+
+.addBtn:disabled {
+  background: #cccccc;
+  cursor: not-allowed;
+}
+
+.taskPage {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.backButton {
+  padding: 8px 16px;
+  background-color: #46a819;
+  color: rgb(7, 7, 7);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.backButton:hover {
+  background-color: #ff0000;
+}
+
+.taskContent h1 {
+  margin-top: 0;
+  color: rgb(0, 0, 0);
+  font-size: 26px;
+}
+
+.taskFullText {
+  margin: 20px 0;
+  padding: 20px;
+  background-color: #d5fcfd;
+  border-radius: 8px;
+}
+
+.taskFullText h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #1b2ab4;
+  font-size: 16px;
+}
+
+.taskFullText p {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.uppdateBlock {
+  position: relative;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1b2ab4;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+  background-color: #d5fcfd;
+  border-radius: 20px;
+}
+
+.input {
+  padding: 12px 16px;
+  width: 100%;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+  margin-bottom: 12px;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #1b2ab4;
+  box-shadow: 0 0 0 3px rgba(69, 96, 214, 0.1);
+}
+
+.input:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.updateBtn {
+  padding: 10px 20px;
+  font-family: inherit;
+  background: #1b2ab4;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.updateBtn:hover {
+  background-color: #1a1872;
+}
+
+.updateBtn:disabled {
+  background: #cccccc;
+  cursor: not-allowed;
+}
+
+.deleteBlock {
+  position: relative;
+  font-size: 13px;
+  font-weight: 600;
+  color: #a81919;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+  background-color: #fdd5d5;
+  border-radius: 20px;
+}
+
+.input3 {
+  padding: 12px 16px;
+  width: 100%;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+  margin-bottom: 12px;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.input3:focus {
+  outline: none;
+  border-color: #cc0505;
+  box-shadow: 0 0 0 3px rgba(69, 96, 214, 0.1);
+}
+
+.input3:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.deleteBtn {
+  padding: 10px 20px;
+  font-family: inherit;
+  background: #a81919;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.deleteBtn:hover {
+  background-color: #8f1515;
+}
+
+.deleteBtn:disabled {
+  background: #cccccc;
+  cursor: not-allowed;
+}
+
+.notFoundPage {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.notFoundPage h2 {
+  color: rgb(69, 96, 214);
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.notFoundPage p {
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.homeButton {
+  padding: 12px 24px;
+  background-color: #46a819;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.homeButton:hover {
+  background-color: #3a8c15;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 18px;
+  color: #666;
+}
+
+.errorPage {
+  text-align: center;
+  padding: 40px;
+  background: #fff3f3;
+  border-radius: 8px;
+  border: 1px solid #ffcdd2;
+}
+
+.errorPage h2 {
+  color: #a81919;
+  margin-bottom: 20px;
+}
+
+input {
+  font-family: inherit;
+}
+
+button {
+  font-family: inherit;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
